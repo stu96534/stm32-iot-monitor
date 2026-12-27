@@ -1,6 +1,6 @@
 # STM32 溫濕度監控與警報器
 
-**STM32F103C8T6 bare-metal firmware: SHTC3 temperature/humidity sensing with CRC check, SSD1306 OLED display, and a 3-state alarm (buzzer + acknowledge button) driven by an interrupt-based, non-blocking main loop.**
+**STM32F103C8T6 bare-metal firmware: SHTC3 temperature/humidity sensing with CRC check, SSD1306 OLED display, and a 3-state alarm (buzzer + acknowledge button) with interrupt-driven button handling.**
 
 ![板子實照：OLED 顯示 ACKED、警示燈亮](assets/photo-board-acked.jpg)
 
