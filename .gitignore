@@ -1,0 +1,8 @@
+build/
+firmware/stm32/test/build/
+*.elf
+*.map
+*.bin
+*.hex
+.vscode/
+.settings/

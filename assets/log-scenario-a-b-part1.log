@@ -1,0 +1,2178 @@
+PC13: t=107500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.10 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.10 C RH=63.62 % raw_t=0x668D raw_rh=0xA2E3 dt=26 ms
+oled=53ms
+timestamp=108086
+PC13: t=108087 led=0
+PC13: t=108500 led=1
+PC13: t=109000 led=0
+PC13: t=109500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.13 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.13 C RH=63.60 % raw_t=0x669A raw_rh=0xA2D2 dt=26 ms
+oled=53ms
+timestamp=110086
+PC13: t=110087 led=0
+PC13: t=110500 led=1
+PC13: t=111000 led=0
+PC13: t=111500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.11 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.11 C RH=63.43 % raw_t=0x6690 raw_rh=0xA266 dt=26 ms
+oled=53ms
+timestamp=112086
+PC13: t=112087 led=0
+PC13: t=112500 led=1
+PC13: t=113000 led=0
+PC13: t=113500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.10 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.10 C RH=63.29 % raw_t=0x668C raw_rh=0xA209 dt=26 ms
+oled=53ms
+timestamp=114086
+PC13: t=114087 led=0
+PC13: t=114500 led=1
+PC13: t=115000 led=0
+PC13: t=115500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.11 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.11 C RH=63.17 % raw_t=0x6690 raw_rh=0xA1B8 dt=26 ms
+oled=53ms
+timestamp=116086
+PC13: t=116087 led=0
+PC13: t=116500 led=1
+PC13: t=117000 led=0
+PC13: t=117500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.11 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.11 C RH=63.07 % raw_t=0x6693 raw_rh=0xA17B dt=26 ms
+oled=53ms
+timestamp=118086
+PC13: t=118087 led=0
+PC13: t=118500 led=1
+PC13: t=119000 led=0
+PC13: t=119500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.08 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.08 C RH=63.00 % raw_t=0x6687 raw_rh=0xA14B dt=26 ms
+oled=53ms
+timestamp=120086
+PC13: t=120087 led=0
+PC13: t=120500 led=1
+PC13: t=121000 led=0
+PC13: t=121500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.11 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.11 C RH=62.97 % raw_t=0x6690 raw_rh=0xA137 dt=26 ms
+oled=53ms
+timestamp=122086
+PC13: t=122087 led=0
+PC13: t=122500 led=1
+PC13: t=123000 led=0
+PC13: t=123500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.11 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.11 C RH=62.93 % raw_t=0x6691 raw_rh=0xA11B dt=26 ms
+oled=53ms
+timestamp=124086
+PC13: t=124087 led=0
+PC13: t=124500 led=1
+PC13: t=125000 led=0
+PC13: t=125500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.14 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.14 C RH=62.92 % raw_t=0x669D raw_rh=0xA119 dt=26 ms
+oled=53ms
+timestamp=126086
+PC13: t=126087 led=0
+PC13: t=126500 led=1
+PC13: t=127000 led=0
+PC13: t=127500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.10 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.10 C RH=62.95 % raw_t=0x668C raw_rh=0xA127 dt=26 ms
+oled=53ms
+timestamp=128086
+PC13: t=128087 led=0
+PC13: t=128500 led=1
+PC13: t=129000 led=0
+PC13: t=129500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.08 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.08 C RH=62.96 % raw_t=0x6687 raw_rh=0xA12F dt=26 ms
+oled=53ms
+timestamp=130086
+PC13: t=130087 led=0
+PC13: t=130500 led=1
+PC13: t=131000 led=0
+PC13: t=131500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.10 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.10 C RH=62.99 % raw_t=0x668D raw_rh=0xA143 dt=26 ms
+oled=53ms
+timestamp=132086
+PC13: t=132087 led=0
+PC13: t=132500 led=1
+PC13: t=133000 led=0
+PC13: t=133500 led=1
+btn: press #4 t=133686 ms
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.12 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.12 C RH=63.15 % raw_t=0x6694 raw_rh=0xA1AC dt=26 ms
+oled=53ms
+timestamp=134086
+PC13: t=134087 led=0
+PC13: t=134500 led=1
+PC13: t=135000 led=0
+PC13: t=135500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.20 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.20 C RH=66.05 % raw_t=0x66B4 raw_rh=0xA91B dt=26 ms
+oled=53ms
+timestamp=136086
+PC13: t=136087 led=0
+PC13: t=136500 led=1
+PC13: t=137000 led=0
+PC13: t=137500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.24 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.24 C RH=72.08 % raw_t=0x66C1 raw_rh=0xB887 dt=26 ms
+oled=53ms
+timestamp=138086
+PC13: t=138087 led=0
+PC13: t=138500 led=1
+PC13: t=139000 led=0
+PC13: t=139500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.32 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.32 C RH=76.97 % raw_t=0x66E1 raw_rh=0xC50D dt=26 ms
+oled=53ms
+timestamp=140086
+PC13: t=140087 led=0
+PC13: t=140500 led=1
+PC13: t=141000 led=0
+PC13: t=141500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.40 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.40 C RH=80.39 % raw_t=0x66FE raw_rh=0xCDCD dt=26 ms
+oled=53ms
+timestamp=142086
+PC13: t=142087 led=0
+PC13: t=142500 led=1
+PC13: t=143000 led=0
+PC13: t=143500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.53 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.53 C RH=82.72 % raw_t=0x672D raw_rh=0xD3C6 dt=26 ms
+oled=53ms
+timestamp=144086
+PC13: t=144087 led=0
+PC13: t=144500 led=1
+PC13: t=145000 led=0
+PC13: t=145500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.64 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.64 C RH=84.25 % raw_t=0x6757 raw_rh=0xD7B4 dt=26 ms
+oled=53ms
+timestamp=146086
+PC13: t=146087 led=0
+PC13: t=146500 led=1
+PC13: t=147000 led=0
+PC13: t=147500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.80 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.80 C RH=85.18 % raw_t=0x6793 raw_rh=0xDA12 dt=26 ms
+oled=53ms
+timestamp=148086
+PC13: t=148087 led=0
+PC13: t=148500 led=1
+PC13: t=149000 led=0
+PC13: t=149500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.87 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.87 C RH=85.75 % raw_t=0x67AF raw_rh=0xDB86 dt=26 ms
+oled=53ms
+timestamp=150086
+PC13: t=150087 led=0
+PC13: t=150500 led=1
+PC13: t=151000 led=0
+PC13: t=151500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.00 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.00 C RH=86.04 % raw_t=0x67DF raw_rh=0xDC48 dt=26 ms
+oled=53ms
+timestamp=152086
+PC13: t=152087 led=0
+PC13: t=152500 led=1
+PC13: t=153000 led=0
+PC13: t=153500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.10 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.10 C RH=86.21 % raw_t=0x6803 raw_rh=0xDCB9 dt=26 ms
+oled=53ms
+timestamp=154086
+PC13: t=154087 led=0
+PC13: t=154500 led=1
+PC13: t=155000 led=0
+PC13: t=155500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.27 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.27 C RH=86.31 % raw_t=0x6843 raw_rh=0xDCF7 dt=26 ms
+oled=53ms
+timestamp=156086
+PC13: t=156087 led=0
+PC13: t=156500 led=1
+PC13: t=157000 led=0
+PC13: t=157500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.35 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.35 C RH=86.34 % raw_t=0x6863 raw_rh=0xDD0B dt=26 ms
+oled=53ms
+timestamp=158086
+PC13: t=158087 led=0
+PC13: t=158500 led=1
+PC13: t=159000 led=0
+PC13: t=159500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.44 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.44 C RH=86.31 % raw_t=0x6884 raw_rh=0xDCF6 dt=26 ms
+oled=53ms
+timestamp=160086
+PC13: t=160087 led=0
+PC13: t=160500 led=1
+PC13: t=161000 led=0
+PC13: t=161500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+fsm: NORMAL -> ALARM by TEMP T=+26.51 C
+T=+26.51 C state=ALARM on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.51 C RH=86.22 % raw_t=0x689E raw_rh=0xDCBD dt=30 ms
+oled=53ms
+timestamp=162089
+PC13: t=162091 led=0
+PC13: t=162500 led=1
+PC13: t=163000 led=0
+PC13: t=163500 led=1
+btn: press #5 t=163976 ms
+fsm: ALARM -> ACKED by BTN T=+26.51 C
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.64 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.64 C RH=86.09 % raw_t=0x68CF raw_rh=0xDC64 dt=26 ms
+oled=53ms
+timestamp=164086
+PC13: t=164087 led=0
+PC13: t=164500 led=1
+PC13: t=165000 led=0
+PC13: t=165500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.73 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.73 C RH=83.91 % raw_t=0x68F1 raw_rh=0xD6D2 dt=26 ms
+oled=53ms
+timestamp=166086
+PC13: t=166087 led=0
+PC13: t=166500 led=1
+PC13: t=167000 led=0
+PC13: t=167500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.80 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.80 C RH=79.89 % raw_t=0x690C raw_rh=0xCC8B dt=26 ms
+oled=53ms
+timestamp=168086
+PC13: t=168087 led=0
+PC13: t=168500 led=1
+PC13: t=169000 led=0
+PC13: t=169500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.84 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.84 C RH=76.22 % raw_t=0x6918 raw_rh=0xC321 dt=26 ms
+oled=53ms
+timestamp=170086
+PC13: t=170087 led=0
+PC13: t=170500 led=1
+PC13: t=171000 led=0
+PC13: t=171500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.84 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.84 C RH=73.11 % raw_t=0x691B raw_rh=0xBB2A dt=26 ms
+oled=53ms
+timestamp=172086
+PC13: t=172087 led=0
+PC13: t=172500 led=1
+PC13: t=173000 led=0
+PC13: t=173500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.84 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.84 C RH=70.70 % raw_t=0x691B raw_rh=0xB501 dt=26 ms
+oled=53ms
+timestamp=174086
+PC13: t=174087 led=0
+PC13: t=174500 led=1
+PC13: t=175000 led=0
+PC13: t=175500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.88 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.88 C RH=68.84 % raw_t=0x6927 raw_rh=0xB03E dt=26 ms
+oled=53ms
+timestamp=176086
+PC13: t=176087 led=0
+PC13: t=176500 led=1
+PC13: t=177000 led=0
+PC13: t=177500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.89 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.89 C RH=67.37 % raw_t=0x692B raw_rh=0xAC79 dt=26 ms
+oled=53ms
+timestamp=178086
+PC13: t=178087 led=0
+PC13: t=178500 led=1
+PC13: t=179000 led=0
+PC13: t=179500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.89 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.89 C RH=66.24 % raw_t=0x692C raw_rh=0xA998 dt=26 ms
+oled=53ms
+timestamp=180086
+PC13: t=180087 led=0
+PC13: t=180500 led=1
+PC13: t=181000 led=0
+PC13: t=181500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.88 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.88 C RH=65.41 % raw_t=0x6929 raw_rh=0xA775 dt=26 ms
+oled=53ms
+timestamp=182086
+PC13: t=182087 led=0
+PC13: t=182500 led=1
+PC13: t=183000 led=0
+PC13: t=183500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.88 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.88 C RH=64.74 % raw_t=0x6928 raw_rh=0xA5BD dt=26 ms
+oled=53ms
+timestamp=184086
+PC13: t=184087 led=0
+PC13: t=184500 led=1
+PC13: t=185000 led=0
+PC13: t=185500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.89 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.89 C RH=64.23 % raw_t=0x692B raw_rh=0xA474 dt=26 ms
+oled=53ms
+timestamp=186086
+PC13: t=186087 led=0
+PC13: t=186500 led=1
+PC13: t=187000 led=0
+PC13: t=187500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.85 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.85 C RH=63.96 % raw_t=0x691E raw_rh=0xA3C2 dt=26 ms
+oled=53ms
+timestamp=188086
+PC13: t=188087 led=0
+PC13: t=188500 led=1
+PC13: t=189000 led=0
+PC13: t=189500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.86 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.86 C RH=64.14 % raw_t=0x691F raw_rh=0xA436 dt=26 ms
+oled=53ms
+timestamp=190086
+PC13: t=190087 led=0
+PC13: t=190500 led=1
+PC13: t=191000 led=0
+PC13: t=191500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.87 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.87 C RH=64.21 % raw_t=0x6925 raw_rh=0xA462 dt=26 ms
+oled=53ms
+timestamp=192086
+PC13: t=192087 led=0
+PC13: t=192500 led=1
+PC13: t=193000 led=0
+PC13: t=193500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.84 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.84 C RH=64.08 % raw_t=0x6919 raw_rh=0xA412 dt=26 ms
+oled=53ms
+timestamp=194086
+PC13: t=194087 led=0
+PC13: t=194500 led=1
+PC13: t=195000 led=0
+PC13: t=195500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.82 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.82 C RH=63.93 % raw_t=0x6912 raw_rh=0xA3AA dt=26 ms
+oled=53ms
+timestamp=196086
+PC13: t=196087 led=0
+PC13: t=196500 led=1
+PC13: t=197000 led=0
+PC13: t=197500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.83 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.83 C RH=63.56 % raw_t=0x6917 raw_rh=0xA2B9 dt=26 ms
+oled=53ms
+timestamp=198086
+PC13: t=198087 led=0
+PC13: t=198500 led=1
+PC13: t=199000 led=0
+PC13: t=199500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.78 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.78 C RH=63.09 % raw_t=0x6901 raw_rh=0xA189 dt=26 ms
+oled=53ms
+timestamp=200086
+PC13: t=200087 led=0
+PC13: t=200500 led=1
+PC13: t=201000 led=0
+PC13: t=201500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.77 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.77 C RH=62.68 % raw_t=0x68FF raw_rh=0xA076 dt=26 ms
+oled=53ms
+timestamp=202086
+PC13: t=202087 led=0
+PC13: t=202500 led=1
+PC13: t=203000 led=0
+PC13: t=203500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.77 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.77 C RH=62.40 % raw_t=0x68FF raw_rh=0x9FC2 dt=26 ms
+oled=53ms
+timestamp=204086
+PC13: t=204087 led=0
+PC13: t=204500 led=1
+PC13: t=205000 led=0
+PC13: t=205500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.68 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.68 C RH=62.22 % raw_t=0x68DF raw_rh=0x9F4B dt=26 ms
+oled=53ms
+timestamp=206086
+PC13: t=206087 led=0
+PC13: t=206500 led=1
+PC13: t=207000 led=0
+PC13: t=207500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.72 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.72 C RH=62.10 % raw_t=0x68EC raw_rh=0x9EFF dt=26 ms
+oled=53ms
+timestamp=208086
+PC13: t=208087 led=0
+PC13: t=208500 led=1
+PC13: t=209000 led=0
+PC13: t=209500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.70 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.70 C RH=61.95 % raw_t=0x68E5 raw_rh=0x9E9D dt=26 ms
+oled=53ms
+timestamp=210086
+PC13: t=210087 led=0
+PC13: t=210500 led=1
+PC13: t=211000 led=0
+PC13: t=211500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.63 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.63 C RH=61.89 % raw_t=0x68CC raw_rh=0x9E72 dt=26 ms
+oled=53ms
+timestamp=212086
+PC13: t=212087 led=0
+PC13: t=212500 led=1
+PC13: t=213000 led=0
+PC13: t=213500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.60 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.60 C RH=61.81 % raw_t=0x68BF raw_rh=0x9E42 dt=26 ms
+oled=53ms
+timestamp=214086
+PC13: t=214087 led=0
+PC13: t=214500 led=1
+PC13: t=215000 led=0
+PC13: t=215500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.56 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.56 C RH=61.74 % raw_t=0x68B1 raw_rh=0x9E0E dt=26 ms
+oled=53ms
+timestamp=216086
+PC13: t=216087 led=0
+PC13: t=216500 led=1
+PC13: t=217000 led=0
+PC13: t=217500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.55 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.55 C RH=61.74 % raw_t=0x68AD raw_rh=0x9E12 dt=26 ms
+oled=53ms
+timestamp=218086
+PC13: t=218087 led=0
+PC13: t=218500 led=1
+PC13: t=219000 led=0
+PC13: t=219500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.55 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.55 C RH=61.81 % raw_t=0x68AB raw_rh=0x9E41 dt=26 ms
+oled=53ms
+timestamp=220086
+PC13: t=220087 led=0
+PC13: t=220500 led=1
+PC13: t=221000 led=0
+PC13: t=221500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.49 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.49 C RH=61.88 % raw_t=0x6896 raw_rh=0x9E6C dt=26 ms
+oled=53ms
+timestamp=222086
+PC13: t=222087 led=0
+PC13: t=222500 led=1
+PC13: t=223000 led=0
+PC13: t=223500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.50 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.50 C RH=61.83 % raw_t=0x6899 raw_rh=0x9E4B dt=26 ms
+oled=53ms
+timestamp=224086
+PC13: t=224087 led=0
+PC13: t=224500 led=1
+PC13: t=225000 led=0
+PC13: t=225500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.47 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.47 C RH=61.69 % raw_t=0x688D raw_rh=0x9DF2 dt=26 ms
+oled=53ms
+timestamp=226086
+PC13: t=226087 led=0
+PC13: t=226500 led=1
+PC13: t=227000 led=0
+PC13: t=227500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.41 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.41 C RH=61.56 % raw_t=0x687A raw_rh=0x9D99 dt=26 ms
+oled=53ms
+timestamp=228086
+PC13: t=228087 led=0
+PC13: t=228500 led=1
+PC13: t=229000 led=0
+PC13: t=229500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.39 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.39 C RH=61.47 % raw_t=0x6870 raw_rh=0x9D62 dt=26 ms
+oled=53ms
+timestamp=230086
+PC13: t=230087 led=0
+PC13: t=230500 led=1
+PC13: t=231000 led=0
+PC13: t=231500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.39 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.39 C RH=61.54 % raw_t=0x6870 raw_rh=0x9D8B dt=26 ms
+oled=53ms
+timestamp=232086
+PC13: t=232087 led=0
+PC13: t=232500 led=1
+PC13: t=233000 led=0
+PC13: t=233500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.40 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.40 C RH=61.56 % raw_t=0x6876 raw_rh=0x9D9E dt=26 ms
+oled=53ms
+timestamp=234086
+PC13: t=234087 led=0
+PC13: t=234500 led=1
+PC13: t=235000 led=0
+PC13: t=235500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.34 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.34 C RH=61.53 % raw_t=0x685E raw_rh=0x9D8A dt=26 ms
+oled=53ms
+timestamp=236086
+PC13: t=236087 led=0
+PC13: t=236500 led=1
+PC13: t=237000 led=0
+PC13: t=237500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.33 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.33 C RH=61.52 % raw_t=0x6859 raw_rh=0x9D7F dt=26 ms
+oled=53ms
+timestamp=238086
+PC13: t=238087 led=0
+PC13: t=238500 led=1
+PC13: t=239000 led=0
+PC13: t=239500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.32 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.32 C RH=61.60 % raw_t=0x6856 raw_rh=0x9DB5 dt=26 ms
+oled=53ms
+timestamp=240086
+PC13: t=240087 led=0
+PC13: t=240500 led=1
+PC13: t=241000 led=0
+PC13: t=241500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.32 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.32 C RH=61.73 % raw_t=0x6856 raw_rh=0x9E08 dt=26 ms
+oled=53ms
+timestamp=242086
+PC13: t=242087 led=0
+PC13: t=242500 led=1
+PC13: t=243000 led=0
+PC13: t=243500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.33 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.33 C RH=61.85 % raw_t=0x6859 raw_rh=0x9E59 dt=26 ms
+oled=53ms
+timestamp=244086
+PC13: t=244087 led=0
+PC13: t=244500 led=1
+PC13: t=245000 led=0
+PC13: t=245500 led=1
+btn: press #6 t=245879 ms
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.29 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.29 C RH=61.98 % raw_t=0x684A raw_rh=0x9EAC dt=26 ms
+oled=53ms
+timestamp=246086
+PC13: t=246087 led=0
+PC13: t=246500 led=1
+btn: press #7 t=246843 ms
+PC13: t=247000 led=0
+PC13: t=247500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.29 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.29 C RH=62.18 % raw_t=0x684D raw_rh=0x9F32 dt=26 ms
+oled=53ms
+timestamp=248086
+PC13: t=248087 led=0
+PC13: t=248500 led=1
+PC13: t=249000 led=0
+PC13: t=249500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.24 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.24 C RH=62.43 % raw_t=0x683A raw_rh=0x9FD8 dt=26 ms
+oled=53ms
+timestamp=250086
+PC13: t=250087 led=0
+PC13: t=250500 led=1
+PC13: t=251000 led=0
+PC13: t=251500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.23 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.23 C RH=62.52 % raw_t=0x6834 raw_rh=0xA011 dt=26 ms
+oled=53ms
+timestamp=252086
+PC13: t=252087 led=0
+PC13: t=252500 led=1
+PC13: t=253000 led=0
+PC13: t=253500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.18 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.18 C RH=62.57 % raw_t=0x6824 raw_rh=0xA031 dt=26 ms
+oled=53ms
+timestamp=254086
+PC13: t=254087 led=0
+PC13: t=254500 led=1
+PC13: t=255000 led=0
+PC13: t=255500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.14 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.14 C RH=62.55 % raw_t=0x6813 raw_rh=0xA025 dt=26 ms
+oled=53ms
+timestamp=256086
+PC13: t=256087 led=0
+PC13: t=256500 led=1
+PC13: t=257000 led=0
+PC13: t=257500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.16 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.16 C RH=62.58 % raw_t=0x681C raw_rh=0xA039 dt=26 ms
+oled=53ms
+timestamp=258086
+PC13: t=258087 led=0
+PC13: t=258500 led=1
+PC13: t=259000 led=0
+PC13: t=259500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.15 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.15 C RH=62.57 % raw_t=0x6817 raw_rh=0xA031 dt=26 ms
+oled=53ms
+timestamp=260086
+PC13: t=260087 led=0
+PC13: t=260500 led=1
+PC13: t=261000 led=0
+PC13: t=261500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.13 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.13 C RH=62.56 % raw_t=0x6810 raw_rh=0xA02A dt=26 ms
+oled=53ms
+timestamp=262086
+PC13: t=262087 led=0
+PC13: t=262500 led=1
+PC13: t=263000 led=0
+PC13: t=263500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.15 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.15 C RH=62.62 % raw_t=0x6816 raw_rh=0xA050 dt=26 ms
+oled=53ms
+timestamp=264086
+PC13: t=264087 led=0
+PC13: t=264500 led=1
+PC13: t=265000 led=0
+PC13: t=265500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.12 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.12 C RH=62.64 % raw_t=0x680B raw_rh=0xA062 dt=26 ms
+oled=53ms
+timestamp=266086
+PC13: t=266087 led=0
+PC13: t=266500 led=1
+PC13: t=267000 led=0
+PC13: t=267500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.09 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.09 C RH=62.62 % raw_t=0x6802 raw_rh=0xA050 dt=26 ms
+oled=53ms
+timestamp=268086
+PC13: t=268087 led=0
+PC13: t=268500 led=1
+PC13: t=269000 led=0
+PC13: t=269500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.07 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.07 C RH=62.64 % raw_t=0x67F8 raw_rh=0xA05D dt=26 ms
+oled=53ms
+timestamp=270086
+PC13: t=270087 led=0
+PC13: t=270500 led=1
+PC13: t=271000 led=0
+PC13: t=271500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.04 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.04 C RH=62.67 % raw_t=0x67ED raw_rh=0xA075 dt=26 ms
+oled=53ms
+timestamp=272086
+PC13: t=272087 led=0
+PC13: t=272500 led=1
+PC13: t=273000 led=0
+PC13: t=273500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.05 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.05 C RH=62.70 % raw_t=0x67F0 raw_rh=0xA084 dt=26 ms
+oled=53ms
+timestamp=274086
+PC13: t=274087 led=0
+PC13: t=274500 led=1
+PC13: t=275000 led=0
+PC13: t=275500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+fsm: ACKED -> NORMAL by TEMP T=+25.98 C
+T=+25.98 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.98 C RH=62.49 % raw_t=0x67D6 raw_rh=0x9FFB dt=30 ms
+oled=53ms
+timestamp=276089
+PC13: t=276091 led=0
+PC13: t=276500 led=1
+PC13: t=277000 led=0
+PC13: t=277500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.02 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.02 C RH=62.34 % raw_t=0x67E6 raw_rh=0x9F9B dt=26 ms
+oled=53ms
+timestamp=278086
+PC13: t=278087 led=0
+PC13: t=278500 led=1
+PC13: t=279000 led=0
+PC13: t=279500 led=1
+btn: press #8 t=279556 ms
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.98 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.98 C RH=62.24 % raw_t=0x67D6 raw_rh=0x9F58 dt=26 ms
+oled=53ms
+timestamp=280086
+PC13: t=280087 led=0
+PC13: t=280500 led=1
+btn: press #9 t=280775 ms
+PC13: t=281000 led=0
+PC13: t=281500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.05 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.05 C RH=65.99 % raw_t=0x67F0 raw_rh=0xA8F3 dt=26 ms
+oled=53ms
+timestamp=282086
+PC13: t=282087 led=0
+btn: press #10 t=282242 ms
+PC13: t=282500 led=1
+PC13: t=283000 led=0
+PC13: t=283500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.10 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.10 C RH=72.72 % raw_t=0x6806 raw_rh=0xBA2E dt=26 ms
+oled=53ms
+timestamp=284086
+PC13: t=284087 led=0
+PC13: t=284500 led=1
+PC13: t=285000 led=0
+PC13: t=285500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.21 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.21 C RH=78.00 % raw_t=0x682E raw_rh=0xC7B2 dt=26 ms
+oled=53ms
+timestamp=286086
+PC13: t=286087 led=0
+PC13: t=286500 led=1
+PC13: t=287000 led=0
+PC13: t=287500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.26 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.26 C RH=81.62 % raw_t=0x6841 raw_rh=0xD0F4 dt=26 ms
+oled=53ms
+timestamp=288086
+PC13: t=288087 led=0
+PC13: t=288500 led=1
+PC13: t=289000 led=0
+PC13: t=289500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.36 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.36 C RH=84.07 % raw_t=0x6867 raw_rh=0xD73C dt=26 ms
+oled=53ms
+timestamp=290086
+PC13: t=290087 led=0
+PC13: t=290500 led=1
+PC13: t=291000 led=0
+PC13: t=291500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.47 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.47 C RH=85.63 % raw_t=0x688D raw_rh=0xDB3A dt=26 ms
+oled=53ms
+timestamp=292086
+PC13: t=292087 led=0
+PC13: t=292500 led=1
+PC13: t=293000 led=0
+PC13: t=293500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+fsm: NORMAL -> ALARM by TEMP T=+26.60 C
+T=+26.60 C state=ALARM on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.60 C RH=86.64 % raw_t=0x68BE raw_rh=0xDDCF dt=30 ms
+oled=53ms
+timestamp=294089
+PC13: t=294091 led=0
+btn: press #11 t=294483 ms
+fsm: ALARM -> ACKED by BTN T=+26.60 C
+PC13: t=294500 led=1
+PC13: t=295000 led=0
+PC13: t=295500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.73 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.73 C RH=87.20 % raw_t=0x68F1 raw_rh=0xDF41 dt=26 ms
+oled=53ms
+timestamp=296086
+PC13: t=296087 led=0
+PC13: t=296500 led=1
+PC13: t=297000 led=0
+btn: press #12 t=297382 ms
+PC13: t=297500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.82 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.82 C RH=85.70 % raw_t=0x6912 raw_rh=0xDB67 dt=26 ms
+oled=53ms
+timestamp=298086
+PC13: t=298087 led=0
+PC13: t=298500 led=1
+btn: press #13 t=298716 ms
+PC13: t=299000 led=0
+PC13: t=299500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.88 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.88 C RH=81.07 % raw_t=0x6929 raw_rh=0xCF8C dt=26 ms
+oled=53ms
+timestamp=300086
+PC13: t=300087 led=0
+PC13: t=300500 led=1
+btn: press #14 t=300501 ms
+PC13: t=301000 led=0
+PC13: t=301500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.91 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.91 C RH=76.70 % raw_t=0x6935 raw_rh=0xC45F dt=26 ms
+oled=53ms
+timestamp=302086
+PC13: t=302087 led=0
+PC13: t=302500 led=1
+PC13: t=303000 led=0
+PC13: t=303500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.95 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.95 C RH=72.98 % raw_t=0x6942 raw_rh=0xBADA dt=26 ms
+oled=53ms
+timestamp=304086
+PC13: t=304087 led=0
+PC13: t=304500 led=1
+PC13: t=305000 led=0
+PC13: t=305500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+27.05 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+27.05 C RH=70.09 % raw_t=0x6967 raw_rh=0xB371 dt=26 ms
+oled=53ms
+timestamp=306086
+PC13: t=306087 led=0
+PC13: t=306500 led=1
+PC13: t=307000 led=0
+PC13: t=307500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+27.06 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+27.06 C RH=67.88 % raw_t=0x696A raw_rh=0xADC7 dt=26 ms
+oled=53ms
+timestamp=308086
+PC13: t=308087 led=0
+PC13: t=308500 led=1
+PC13: t=309000 led=0
+PC13: t=309500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+27.08 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+27.08 C RH=66.16 % raw_t=0x6975 raw_rh=0xA962 dt=26 ms
+oled=53ms
+timestamp=310086
+PC13: t=310087 led=0
+PC13: t=310500 led=1
+PC13: t=311000 led=0
+PC13: t=311500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+27.06 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+27.06 C RH=64.90 % raw_t=0x696A raw_rh=0xA628 dt=26 ms
+oled=53ms
+timestamp=312086
+PC13: t=312087 led=0
+PC13: t=312500 led=1
+PC13: t=313000 led=0
+PC13: t=313500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+27.10 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+27.10 C RH=64.10 % raw_t=0x6979 raw_rh=0xA419 dt=26 ms
+oled=53ms
+timestamp=314086
+PC13: t=314087 led=0
+PC13: t=314500 led=1
+PC13: t=315000 led=0
+PC13: t=315500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+27.08 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+27.08 C RH=63.47 % raw_t=0x6975 raw_rh=0xA27C dt=26 ms
+oled=53ms
+timestamp=316086
+PC13: t=316087 led=0
+PC13: t=316500 led=1
+PC13: t=317000 led=0
+PC13: t=317500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+27.12 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+27.12 C RH=63.01 % raw_t=0x6983 raw_rh=0xA151 dt=26 ms
+oled=53ms
+timestamp=318086
+PC13: t=318087 led=0
+PC13: t=318500 led=1
+PC13: t=319000 led=0
+PC13: t=319500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+27.10 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+27.10 C RH=62.65 % raw_t=0x697C raw_rh=0xA067 dt=26 ms
+oled=53ms
+timestamp=320086
+PC13: t=320087 led=0
+PC13: t=320500 led=1
+PC13: t=321000 led=0
+PC13: t=321500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+27.08 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+27.08 C RH=62.31 % raw_t=0x6975 raw_rh=0x9F85 dt=26 ms
+oled=53ms
+timestamp=322086
+PC13: t=322087 led=0
+PC13: t=322500 led=1
+PC13: t=323000 led=0
+PC13: t=323500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+27.09 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+27.09 C RH=62.06 % raw_t=0x6976 raw_rh=0x9EE1 dt=26 ms
+oled=53ms
+timestamp=324086
+PC13: t=324087 led=0
+PC13: t=324500 led=1
+PC13: t=325000 led=0
+PC13: t=325500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+27.04 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+27.04 C RH=61.81 % raw_t=0x6966 raw_rh=0x9E42 dt=26 ms
+oled=53ms
+timestamp=326086
+PC13: t=326087 led=0
+PC13: t=326500 led=1
+PC13: t=327000 led=0
+PC13: t=327500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+27.04 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+27.04 C RH=61.74 % raw_t=0x6963 raw_rh=0x9E0E dt=26 ms
+oled=53ms
+timestamp=328086
+PC13: t=328087 led=0
+PC13: t=328500 led=1
+PC13: t=329000 led=0
+PC13: t=329500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.98 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.98 C RH=61.66 % raw_t=0x694E raw_rh=0x9DDA dt=26 ms
+oled=53ms
+timestamp=330086
+PC13: t=330087 led=0
+PC13: t=330500 led=1
+PC13: t=331000 led=0
+PC13: t=331500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.98 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.98 C RH=61.52 % raw_t=0x694E raw_rh=0x9D84 dt=26 ms
+oled=53ms
+timestamp=332086
+PC13: t=332087 led=0
+PC13: t=332500 led=1
+PC13: t=333000 led=0
+PC13: t=333500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+27.00 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+27.00 C RH=61.38 % raw_t=0x6955 raw_rh=0x9D26 dt=26 ms
+oled=53ms
+timestamp=334086
+PC13: t=334087 led=0
+PC13: t=334500 led=1
+PC13: t=335000 led=0
+PC13: t=335500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.97 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.97 C RH=61.25 % raw_t=0x6949 raw_rh=0x9CD2 dt=26 ms
+oled=53ms
+timestamp=336086
+PC13: t=336087 led=0
+PC13: t=336500 led=1
+PC13: t=337000 led=0
+PC13: t=337500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.91 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.91 C RH=61.16 % raw_t=0x6934 raw_rh=0x9C93 dt=26 ms
+oled=53ms
+timestamp=338086
+PC13: t=338087 led=0
+PC13: t=338500 led=1
+PC13: t=339000 led=0
+PC13: t=339500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.89 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.89 C RH=61.16 % raw_t=0x692C raw_rh=0x9C94 dt=26 ms
+oled=53ms
+timestamp=340086
+PC13: t=340087 led=0
+PC13: t=340500 led=1
+PC13: t=341000 led=0
+PC13: t=341500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.88 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.88 C RH=61.31 % raw_t=0x6927 raw_rh=0x9CFA dt=26 ms
+oled=53ms
+timestamp=342086
+PC13: t=342087 led=0
+PC13: t=342500 led=1
+PC13: t=343000 led=0
+PC13: t=343500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.86 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.86 C RH=61.35 % raw_t=0x691F raw_rh=0x9D13 dt=26 ms
+oled=53ms
+timestamp=344086
+PC13: t=344087 led=0
+PC13: t=344500 led=1
+PC13: t=345000 led=0
+PC13: t=345500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.84 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.84 C RH=61.30 % raw_t=0x6918 raw_rh=0x9CF1 dt=26 ms
+oled=53ms
+timestamp=346086
+PC13: t=346087 led=0
+PC13: t=346500 led=1
+PC13: t=347000 led=0
+PC13: t=347500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.83 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.83 C RH=61.31 % raw_t=0x6917 raw_rh=0x9CF5 dt=26 ms
+oled=53ms
+timestamp=348086
+PC13: t=348087 led=0
+PC13: t=348500 led=1
+PC13: t=349000 led=0
+PC13: t=349500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.80 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.80 C RH=61.52 % raw_t=0x6909 raw_rh=0x9D7E dt=26 ms
+oled=53ms
+timestamp=350086
+PC13: t=350087 led=0
+PC13: t=350500 led=1
+PC13: t=351000 led=0
+PC13: t=351500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.78 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.78 C RH=61.51 % raw_t=0x6904 raw_rh=0x9D7D dt=26 ms
+oled=53ms
+timestamp=352086
+PC13: t=352087 led=0
+PC13: t=352500 led=1
+PC13: t=353000 led=0
+PC13: t=353500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.73 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.73 C RH=61.47 % raw_t=0x68F2 raw_rh=0x9D62 dt=26 ms
+oled=53ms
+timestamp=354086
+PC13: t=354087 led=0
+PC13: t=354500 led=1
+PC13: t=355000 led=0
+PC13: t=355500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.76 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.76 C RH=61.52 % raw_t=0x68FB raw_rh=0x9D7E dt=26 ms
+oled=53ms
+timestamp=356086
+PC13: t=356087 led=0
+PC13: t=356500 led=1
+PC13: t=357000 led=0
+PC13: t=357500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.69 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.69 C RH=61.49 % raw_t=0x68E1 raw_rh=0x9D6F dt=26 ms
+oled=53ms
+timestamp=358086
+PC13: t=358087 led=0
+PC13: t=358500 led=1
+PC13: t=359000 led=0
+PC13: t=359500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.68 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.68 C RH=61.40 % raw_t=0x68DC raw_rh=0x9D32 dt=26 ms
+oled=53ms
+timestamp=360086
+PC13: t=360087 led=0
+PC13: t=360500 led=1
+PC13: t=361000 led=0
+PC13: t=361500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.63 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.63 C RH=61.22 % raw_t=0x68CA raw_rh=0x9CBC dt=26 ms
+oled=53ms
+timestamp=362086
+PC13: t=362087 led=0
+PC13: t=362500 led=1
+PC13: t=363000 led=0
+PC13: t=363500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.60 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.60 C RH=61.12 % raw_t=0x68BF raw_rh=0x9C7D dt=26 ms
+oled=53ms
+timestamp=364086
+PC13: t=364087 led=0
+PC13: t=364500 led=1
+PC13: t=365000 led=0
+PC13: t=365500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.59 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.59 C RH=61.10 % raw_t=0x68BC raw_rh=0x9C70 dt=26 ms
+oled=53ms
+timestamp=366086
+PC13: t=366087 led=0
+PC13: t=366500 led=1
+PC13: t=367000 led=0
+PC13: t=367500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.53 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.53 C RH=61.10 % raw_t=0x68A6 raw_rh=0x9C6D dt=26 ms
+oled=53ms
+timestamp=368086
+PC13: t=368087 led=0
+PC13: t=368500 led=1
+PC13: t=369000 led=0
+PC13: t=369500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.52 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.52 C RH=61.09 % raw_t=0x68A3 raw_rh=0x9C64 dt=26 ms
+oled=53ms
+timestamp=370086
+PC13: t=370087 led=0
+PC13: t=370500 led=1
+PC13: t=371000 led=0
+PC13: t=371500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.53 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.53 C RH=61.14 % raw_t=0x68A6 raw_rh=0x9C89 dt=26 ms
+oled=53ms
+timestamp=372086
+PC13: t=372087 led=0
+PC13: t=372500 led=1
+PC13: t=373000 led=0
+PC13: t=373500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.45 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.45 C RH=61.27 % raw_t=0x6889 raw_rh=0x9CDD dt=26 ms
+oled=53ms
+timestamp=374086
+PC13: t=374087 led=0
+PC13: t=374500 led=1
+PC13: t=375000 led=0
+PC13: t=375500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.43 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.43 C RH=61.45 % raw_t=0x6880 raw_rh=0x9D50 dt=26 ms
+oled=53ms
+timestamp=376086
+PC13: t=376087 led=0
+PC13: t=376500 led=1
+PC13: t=377000 led=0
+PC13: t=377500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.41 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.41 C RH=61.72 % raw_t=0x6879 raw_rh=0x9E07 dt=26 ms
+oled=53ms
+timestamp=378086
+PC13: t=378087 led=0
+PC13: t=378500 led=1
+PC13: t=379000 led=0
+PC13: t=379500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.40 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.40 C RH=61.86 % raw_t=0x6874 raw_rh=0x9E60 dt=26 ms
+oled=53ms
+timestamp=380086
+PC13: t=380087 led=0
+PC13: t=380500 led=1
+PC13: t=381000 led=0
+PC13: t=381500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.37 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.37 C RH=61.97 % raw_t=0x686A raw_rh=0x9EA7 dt=26 ms
+oled=53ms
+timestamp=382086
+PC13: t=382087 led=0
+PC13: t=382500 led=1
+PC13: t=383000 led=0
+PC13: t=383500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.36 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.36 C RH=62.03 % raw_t=0x6867 raw_rh=0x9ECD dt=26 ms
+oled=53ms
+timestamp=384086
+PC13: t=384087 led=0
+PC13: t=384500 led=1
+PC13: t=385000 led=0
+PC13: t=385500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.36 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.36 C RH=62.12 % raw_t=0x6866 raw_rh=0x9F09 dt=26 ms
+oled=53ms
+timestamp=386086
+PC13: t=386087 led=0
+PC13: t=386500 led=1
+PC13: t=387000 led=0
+PC13: t=387500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.33 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.33 C RH=62.08 % raw_t=0x6859 raw_rh=0x9EED dt=26 ms
+oled=53ms
+timestamp=388086
+PC13: t=388087 led=0
+PC13: t=388500 led=1
+PC13: t=389000 led=0
+PC13: t=389500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.33 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.33 C RH=62.12 % raw_t=0x685A raw_rh=0x9F0A dt=26 ms
+oled=53ms
+timestamp=390086
+PC13: t=390087 led=0
+PC13: t=390500 led=1
+PC13: t=391000 led=0
+PC13: t=391500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.31 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.31 C RH=62.20 % raw_t=0x6854 raw_rh=0x9F3D dt=26 ms
+oled=53ms
+timestamp=392086
+PC13: t=392087 led=0
+PC13: t=392500 led=1
+PC13: t=393000 led=0
+PC13: t=393500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.28 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.28 C RH=62.18 % raw_t=0x6846 raw_rh=0x9F34 dt=26 ms
+oled=53ms
+timestamp=394086
+PC13: t=394087 led=0
+PC13: t=394500 led=1
+PC13: t=395000 led=0
+PC13: t=395500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.29 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.29 C RH=62.08 % raw_t=0x684D raw_rh=0x9EEE dt=26 ms
+oled=53ms
+timestamp=396086
+PC13: t=396087 led=0
+PC13: t=396500 led=1
+PC13: t=397000 led=0
+PC13: t=397500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.27 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.27 C RH=62.01 % raw_t=0x6843 raw_rh=0x9EC2 dt=26 ms
+oled=53ms
+timestamp=398086
+PC13: t=398087 led=0
+PC13: t=398500 led=1
+PC13: t=399000 led=0
+PC13: t=399500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.22 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.22 C RH=62.00 % raw_t=0x6830 raw_rh=0x9EBB dt=26 ms
+oled=53ms
+timestamp=400086
+PC13: t=400087 led=0
+PC13: t=400500 led=1
+PC13: t=401000 led=0
+PC13: t=401500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.23 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.23 C RH=62.01 % raw_t=0x6836 raw_rh=0x9EC0 dt=26 ms
+oled=53ms
+timestamp=402086
+PC13: t=402087 led=0
+PC13: t=402500 led=1
+PC13: t=403000 led=0
+PC13: t=403500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.17 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.17 C RH=62.04 % raw_t=0x6820 raw_rh=0x9ED9 dt=26 ms
+oled=53ms
+timestamp=404086
+PC13: t=404087 led=0
+PC13: t=404500 led=1
+PC13: t=405000 led=0
+PC13: t=405500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.17 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.17 C RH=62.13 % raw_t=0x681E raw_rh=0x9F0F dt=26 ms
+oled=53ms
+timestamp=406086
+PC13: t=406087 led=0
+PC13: t=406500 led=1
+PC13: t=407000 led=0
+PC13: t=407500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.16 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.16 C RH=62.23 % raw_t=0x681A raw_rh=0x9F51 dt=26 ms
+oled=53ms
+timestamp=408086
+PC13: t=408087 led=0
+PC13: t=408500 led=1
+PC13: t=409000 led=0
+PC13: t=409500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.15 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.15 C RH=62.36 % raw_t=0x6817 raw_rh=0x9FA5 dt=26 ms
+oled=53ms
+timestamp=410086
+PC13: t=410087 led=0
+PC13: t=410500 led=1
+PC13: t=411000 led=0
+PC13: t=411500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.12 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.12 C RH=62.44 % raw_t=0x680D raw_rh=0x9FDD dt=26 ms
+oled=53ms
+timestamp=412086
+PC13: t=412087 led=0
+PC13: t=412500 led=1
+PC13: t=413000 led=0
+PC13: t=413500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.12 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.12 C RH=62.42 % raw_t=0x680C raw_rh=0x9FCC dt=26 ms
+oled=53ms
+timestamp=414086
+PC13: t=414087 led=0
+PC13: t=414500 led=1
+PC13: t=415000 led=0
+PC13: t=415500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.08 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.08 C RH=62.38 % raw_t=0x67FB raw_rh=0x9FB2 dt=26 ms
+oled=53ms
+timestamp=416086
+PC13: t=416087 led=0
+PC13: t=416500 led=1
+PC13: t=417000 led=0
+PC13: t=417500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.07 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.07 C RH=62.72 % raw_t=0x67F9 raw_rh=0xA092 dt=26 ms
+oled=53ms
+timestamp=418086
+PC13: t=418087 led=0
+PC13: t=418500 led=1
+PC13: t=419000 led=0
+PC13: t=419500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.05 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.05 C RH=62.98 % raw_t=0x67F3 raw_rh=0xA13B dt=26 ms
+oled=53ms
+timestamp=420086
+PC13: t=420087 led=0
+PC13: t=420500 led=1
+PC13: t=421000 led=0
+PC13: t=421500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.05 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.05 C RH=62.87 % raw_t=0x67F0 raw_rh=0xA0F9 dt=26 ms
+oled=53ms
+timestamp=422086
+PC13: t=422087 led=0
+PC13: t=422500 led=1
+PC13: t=423000 led=0
+PC13: t=423500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.04 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.04 C RH=62.67 % raw_t=0x67ED raw_rh=0xA073 dt=26 ms
+oled=53ms
+timestamp=424086
+PC13: t=424087 led=0
+PC13: t=424500 led=1
+PC13: t=425000 led=0
+PC13: t=425500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.01 C state=ACKED on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.01 C RH=62.46 % raw_t=0x67E3 raw_rh=0x9FE8 dt=26 ms
+oled=53ms
+timestamp=426086
+PC13: t=426087 led=0
+PC13: t=426500 led=1
+PC13: t=427000 led=0
+PC13: t=427500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+fsm: ACKED -> NORMAL by TEMP T=+25.95 C
+T=+25.95 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.95 C RH=62.24 % raw_t=0x67CD raw_rh=0x9F57 dt=30 ms
+oled=53ms
+timestamp=428089
+PC13: t=428091 led=0
+PC13: t=428500 led=1
+PC13: t=429000 led=0
+PC13: t=429500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+25.97 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+25.97 C RH=62.13 % raw_t=0x67D3 raw_rh=0x9F11 dt=26 ms
+oled=53ms
+timestamp=430086
+PC13: t=430087 led=0
+PC13: t=430500 led=1
+PC13: t=431000 led=0
+PC13: t=431500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.18 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.18 C RH=62.15 % raw_t=0x6824 raw_rh=0x9F1C dt=26 ms
+oled=53ms
+timestamp=432086
+PC13: t=432087 led=0
+PC13: t=432500 led=1
+PC13: t=433000 led=0
+PC13: t=433500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.26 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.26 C RH=71.19 % raw_t=0x6841 raw_rh=0xB640 dt=26 ms
+oled=53ms
+timestamp=434086
+PC13: t=434087 led=0
+PC13: t=434500 led=1
+PC13: t=435000 led=0
+PC13: t=435500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.29 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.29 C RH=79.36 % raw_t=0x684B raw_rh=0xCB2C dt=26 ms
+oled=53ms
+timestamp=436086
+PC13: t=436087 led=0
+PC13: t=436500 led=1
+PC13: t=437000 led=0
+PC13: t=437500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.27 C state=NORMAL on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.27 C RH=84.44 % raw_t=0x6843 raw_rh=0xD82C dt=26 ms
+oled=53ms
+timestamp=438086
+PC13: t=438087 led=0
+PC13: t=438500 led=1
+PC13: t=439000 led=0
+PC13: t=439500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+fsm: NORMAL -> ALARM by TEMP T=+26.58 C
+T=+26.58 C state=ALARM on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.58 C RH=87.60 % raw_t=0x68B8 raw_rh=0xE047 dt=30 ms
+oled=53ms
+timestamp=440089
+PC13: t=440091 led=0
+PC13: t=440500 led=1
+PC13: t=441000 led=0
+PC13: t=441500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.54 C state=ALARM on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.54 C RH=89.75 % raw_t=0x68AA raw_rh=0xE5C6 dt=26 ms
+oled=53ms
+timestamp=442086
+PC13: t=442087 led=0
+PC13: t=442500 led=1
+PC13: t=443000 led=0
+PC13: t=443500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.58 C state=ALARM on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.58 C RH=91.14 % raw_t=0x68B7 raw_rh=0xE958 dt=26 ms
+oled=53ms
+timestamp=444086
+PC13: t=444087 led=0
+PC13: t=444500 led=1
+PC13: t=445000 led=0
+PC13: t=445500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.57 C state=ALARM on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.57 C RH=91.98 % raw_t=0x68B4 raw_rh=0xEB79 dt=26 ms
+oled=53ms
+timestamp=446086
+PC13: t=446087 led=0
+PC13: t=446500 led=1
+PC13: t=447000 led=0
+PC13: t=447500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.53 C state=ALARM on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.53 C RH=92.51 % raw_t=0x68A6 raw_rh=0xECD9 dt=26 ms
+oled=53ms
+timestamp=448086
+PC13: t=448087 led=0
+PC13: t=448500 led=1
+PC13: t=449000 led=0
+PC13: t=449500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.46 C state=ALARM on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.46 C RH=92.81 % raw_t=0x688B raw_rh=0xED9E dt=26 ms
+oled=53ms
+timestamp=450086
+PC13: t=450087 led=0
+PC13: t=450500 led=1
+PC13: t=451000 led=0
+PC13: t=451500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.55 C state=ALARM on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.55 C RH=91.04 % raw_t=0x68AB raw_rh=0xE912 dt=26 ms
+oled=53ms
+timestamp=452086
+PC13: t=452087 led=0
+PC13: t=452500 led=1
+PC13: t=453000 led=0
+PC13: t=453500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.55 C state=ALARM on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.55 C RH=86.74 % raw_t=0x68AB raw_rh=0xDE14 dt=26 ms
+oled=53ms
+timestamp=454086
+PC13: t=454087 led=0
+PC13: t=454500 led=1
+PC13: t=455000 led=0
+PC13: t=455500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.52 C state=ALARM on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.52 C RH=82.65 % raw_t=0x68A3 raw_rh=0xD397 dt=26 ms
+oled=53ms
+timestamp=456086
+PC13: t=456087 led=0
+PC13: t=456500 led=1
+PC13: t=457000 led=0
+PC13: t=457500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.50 C state=ALARM on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.50 C RH=79.30 % raw_t=0x689B raw_rh=0xCB04 dt=26 ms
+oled=53ms
+timestamp=458086
+PC13: t=458087 led=0
+PC13: t=458500 led=1
+PC13: t=459000 led=0
+PC13: t=459500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.47 C state=ALARM on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.47 C RH=76.76 % raw_t=0x688E raw_rh=0xC487 dt=26 ms
+oled=53ms
+timestamp=460086
+PC13: t=460087 led=0
+PC13: t=460500 led=1
+PC13: t=461000 led=0
+PC13: t=461500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.43 C state=ALARM on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.43 C RH=74.43 % raw_t=0x687E raw_rh=0xBE8F dt=26 ms
+oled=53ms
+timestamp=462086
+PC13: t=462087 led=0
+PC13: t=462500 led=1
+PC13: t=463000 led=0
+PC13: t=463500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.43 C state=ALARM on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.43 C RH=72.29 % raw_t=0x6880 raw_rh=0xB911 dt=26 ms
+oled=53ms
+timestamp=464086
+PC13: t=464087 led=0
+PC13: t=464500 led=1
+PC13: t=465000 led=0
+PC13: t=465500 led=1
+wakeup cmd HAL=0 err=0x00000000
+measure cmd HAL=0 err=0x00000000
+measure data HAL=0 err=0x00000000
+T=+26.36 C state=ALARM on=2650 hyst=50
+sleep cmd HAL=0 err=0x00000000
+T=+26.36 C RH=70.50 % raw_t=0x6867 raw_rh=0xB480 dt=26 ms
+oled=53ms
+timestamp=466086
+PC13: t=466087 led=0
+PC13: t=466500 led=1
+PC13: t=467000 led=0
