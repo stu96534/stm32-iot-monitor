@@ -4,9 +4,7 @@
 
 ![板子實照：OLED 顯示 ACKED、警示燈亮](assets/photo-board-acked.jpg)
 
-> Demo 影片：（錄好後貼連結）
-
-這是「STM32 IoT 溫濕度監控系統」的第一階段（M1，本機量測與警報）。後續會加上 EEPROM 紀錄、UART 封包與 ESP32 上傳雲端。
+> Demo 影片：[連結](https://www.youtube.com/watch?v=0AWMuMt0KWQ&t=35s)
 
 ## 功能
 
