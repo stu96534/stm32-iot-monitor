@@ -1,0 +1,15 @@
+SHTC3 id=0x0887 ID OK
+T=+23.98 C state=NORMAL on=2450 hyst=50
+T=+23.98 C RH=66.00 % raw_t=0x64EC raw_rh=0xA8F7 dt=14 ms
+
+[2027-01-02 11:33:03.262]# RECV ASCII/100 <<<
+T=+23.98 C state=NORMAL on=2450 hyst=50
+T=+23.98 C RH=65.97 % raw_t=0x64EC raw_rh=0xA8E6 dt=14 ms
+
+[2027-01-02 11:33:05.260]# RECV ASCII/100 <<<
+T=+23.98 C state=NORMAL on=2450 hyst=50
+T=+23.98 C RH=65.96 % raw_t=0x64EA raw_rh=0xA8DF dt=14 ms
+shtc3: CRC err=0x00000000 attempts=3 dt=37 ms
+
+timestamp=18042
+PC13: t=18043 led=0

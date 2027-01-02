@@ -92,6 +92,12 @@ static void fix_t_crc(step_t *s, int n)
     }
 }
 
+static int failure_is(uint8_t index, shtc3_status_t st, uint32_t err)
+{
+    shtc3_failure_t f;
+    return shtc3_get_failure(index, &f) && f.status == st && f.i2c_error == err;
+}
+
 static shtc3_status_t run_measure(step_t *s, int n, shtc3_sample_t *out)
 {
     fix_t_crc(s, n);
@@ -148,6 +154,8 @@ int main(void)
         step_t s[] = {T_OK, T_OK, R_BAD_CRC, T_OK, R_GOOD, T_OK};
         check("CRC once then OK", run_measure(s, 6, &out) == SHTC3_OK);
         check("retry attempts 2", out.attempts == 2U);
+        check("retry failure kept", shtc3_failure_count() == 1U &&
+              failure_is(0U, SHTC3_ERR_CRC, 0U));
     }
     { /* 5. timeout on every read */
         step_t s[] = {T_OK, T_OK, {'R', HAL_TIMEOUT, HAL_I2C_ERROR_TIMEOUT, {0}},
@@ -185,6 +193,33 @@ int main(void)
         id = 0U;
         load(s, 4);
         check("ID CRC", shtc3_read_id(&id) == SHTC3_ERR_CRC && id == 0U);
+    }
+    { /* 11. a different reason each time, then good: every reason is kept */
+        step_t s[] = {T_OK, T_NACK, T_OK, R_BAD_CRC, T_OK, R_GOOD, T_OK};
+        check("NACK, CRC, OK", run_measure(s, 7, &out) == SHTC3_OK && out.attempts == 3U);
+        check("mixed count", shtc3_failure_count() == 2U);
+        check("mixed 1 NACK", failure_is(0U, SHTC3_ERR_NACK, HAL_I2C_ERROR_AF));
+        check("mixed 2 CRC, err 0", failure_is(1U, SHTC3_ERR_CRC, 0U));
+        shtc3_failure_t f = {SHTC3_ERR_BUS, 7U};
+        check("index out of range", !shtc3_get_failure(2U, &f) &&
+              f.status == SHTC3_ERR_BUS && f.i2c_error == 7U);
+        check("null failure out", !shtc3_get_failure(0U, NULL));
+    }
+    { /* 12. all three fail, sleep fails too: three entries, sleep not listed */
+        step_t s[] = {T_OK, T_TIMEOUT, T_OK, R_BAD_CRC, T_NACK, T_NACK};
+        check("TIMEOUT, CRC, NACK", run_measure(s, 6, &out) == SHTC3_ERR_NACK);
+        check("three failures", shtc3_failure_count() == 3U &&
+              failure_is(0U, SHTC3_ERR_TIMEOUT, HAL_I2C_ERROR_TIMEOUT) &&
+              failure_is(1U, SHTC3_ERR_CRC, 0U) &&
+              failure_is(2U, SHTC3_ERR_NACK, HAL_I2C_ERROR_AF));
+    }
+    { /* 13. old failures do not leak into the next measurement */
+        step_t good[] = {T_OK, T_OK, R_GOOD, T_OK};
+        check("good after failures", run_measure(good, 4, &out) == SHTC3_OK);
+        check("failures cleared", shtc3_failure_count() == 0U);
+        step_t missing[] = {T_NACK};
+        check("wake-up NACK", run_measure(missing, 1, &out) == SHTC3_ERR_NACK);
+        check("wake-up is not an attempt", shtc3_failure_count() == 0U);
     }
     check("status names", strcmp(shtc3_status_str(SHTC3_ERR_TIMEOUT), "TIMEOUT") == 0);
 

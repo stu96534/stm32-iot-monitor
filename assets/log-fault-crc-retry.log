@@ -1,0 +1,7 @@
+shtc3: OK after 2 attempts
+T=+23.92 C state=NORMAL on=2450 hyst=50
+T=+23.92 C RH=66.15 % raw_t=0x64D5 raw_rh=0xA95A dt=26 ms
+
+shtc3: OK after 2 attempts
+T=+23.94 C state=NORMAL on=2450 hyst=50
+T=+23.94 C RH=66.25 % raw_t=0x64DD raw_rh=0xA9A0 dt=26 ms

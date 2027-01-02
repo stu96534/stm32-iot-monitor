@@ -87,6 +87,7 @@ static const char *alarm_state_name(alarm_state_t s);
 static bool alarm_handle_event(alarm_event_t ev);
 static void i2c_scan(void);
 static void sensor_read_id(void);
+static void log_sensor_failures(void);
 static void sensor_measure(void);
 static HAL_StatusTypeDef oled_show_alarm_state(void);
 static void oled_update_alarm_state(void);
@@ -343,6 +344,19 @@ static void sensor_read_id(void)
              shtc3_id_valid(id) ? "ID OK" : "ID BAD");
 }
 
+/* One line per failed attempt of the last measurement, also when a retry
+ * succeeded, so the log tells why the earlier attempts failed. */
+static void log_sensor_failures(void)
+{
+  shtc3_failure_t failure;
+  for (uint8_t i = 0U; shtc3_get_failure(i, &failure); i++) {
+    log_printf("shtc3: try %u/%u %s err=0x%08lX\r\n", (unsigned int)i + 1U,
+               (unsigned int)SHTC3_MAX_ATTEMPTS,
+               shtc3_status_str(failure.status),
+               (unsigned long)failure.i2c_error);
+  }
+}
+
 /* One scheduled measurement. Only a CRC-checked sample may change the alarm
  * state; on failure t100/rh100, the alarm state and the OLED keep their last
  * values and the next period simply tries again. */
@@ -354,6 +368,7 @@ static void sensor_measure(void)
   uint32_t start = HAL_GetTick();
   shtc3_status_t st = shtc3_measure(&sample);
   uint32_t elapsed = HAL_GetTick() - start;
+  log_sensor_failures();
   if (st != SHTC3_OK) {
     log_printf("shtc3: %s err=0x%08lX attempts=%u dt=%lu ms\r\n",
                shtc3_status_str(st), (unsigned long)shtc3_last_i2c_error(),

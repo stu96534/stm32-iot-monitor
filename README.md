@@ -4,7 +4,9 @@
 
 ![板子實照：OLED 顯示 ACKED、警示燈亮](assets/photo-board-acked.jpg)
 
-> Demo 影片：[連結](https://www.youtube.com/watch?v=0AWMuMt0KWQ&t=35s)
+> Demo 影片：（錄好後貼連結）
+
+這是「STM32 IoT 溫濕度監控系統」的第一階段（M1，本機量測與警報）。後續會加上 EEPROM 紀錄、UART 封包與 ESP32 上傳雲端。
 
 ## 功能
 
@@ -58,16 +60,16 @@ flowchart TB
 | 項目 | 方法 | 結果 |
 |---|---|---|
 | 警報狀態機 | 電腦上表格測試：15 格轉移表＋邊界、10 步情境、輸出 | 36 筆 PASS（`-Wall -Wextra -Wconversion`、ASan／UBSan） |
-| SHTC3 驅動 | 假的 I²C 匯流排照劇本回 ACK／NACK／逾時／CRC 錯 | 38 項檢查 PASS；故意改壞驅動 3 種都抓到 |
+| SHTC3 驅動 | 假的 I²C 匯流排照劇本回 ACK／NACK／逾時／CRC 錯 | 55 項檢查 PASS；故意改壞驅動 5 種都抓到 |
 | CRC 與換算 | datasheet 的已知測資 | PASS |
 | 韌體建置 | arm-none-eabi-gcc 13.2 | 0 警告 |
 | 上板情境 | 兩個警報情境跑完整流程，UART log 留存 | 狀態轉移符合需求 |
 | 時序 | 邏輯分析儀量 clock stretching、OLED 刷新、按鍵彈跳與反應時間 | 見測試報告 |
-| 故障注入 | 拿掉防彈跳、按鍵卡住（已完成）；OLED 斷線、感測器斷線、CRC 損毀（進行中） | 見測試報告 |
+| 故障注入 | 拿掉防彈跳、按鍵卡住、感測器斷線、CRC 損毀（已完成）；OLED 斷線（整理中） | 見測試報告 |
 
 幾個量到的數字：
 
-- 一次 SHTC3 量測約 26 ms，其中晶片用 clock stretching 拉住 SCL 約 7.8 ms。
+- 一次 SHTC3 量測約 14 ms（驅動化前把 UART log 算進去是 26 ms），其中晶片用 clock stretching 拉住 SCL 約 7.8 ms。
 - OLED 整張清除再畫字：100 kHz 150.6 ms、400 kHz 38.7 ms（邏輯分析儀）；平常只更新文字約 53 ms。
 - 按鍵放開的彈跳約 174 µs；穩穩按 10 下得到 10 個事件；在量測與 OLED 更新途中按下也不會漏，最晚約 85 ms 處理。
 - 拿掉防彈跳時，按 10 下被算成 49 次（ISR 進了 121 次）。

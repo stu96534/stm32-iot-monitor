@@ -17,6 +17,8 @@ static I2C_HandleTypeDef *s_hi2c = NULL;
 static uint32_t s_last_error = 0U;
 static uint8_t s_last_attempts = 0U;
 static uint32_t s_sleep_fail = 0U;
+static shtc3_failure_t s_failures[SHTC3_MAX_ATTEMPTS];
+static uint8_t s_failure_count = 0U;
 
 /* HAL reports a missing ACK as HAL_ERROR with the AF bit, a stuck bus as
  * HAL_BUSY, and a timeout as HAL_TIMEOUT or the TIMEOUT bit. */
@@ -58,6 +60,15 @@ static shtc3_status_t receive(uint8_t *buf, uint16_t size)
     return from_hal(st, s_last_error);
 }
 
+static void record_failure(shtc3_status_t st, uint32_t err)
+{
+    if (s_failure_count < SHTC3_MAX_ATTEMPTS) {
+        s_failures[s_failure_count].status = st;
+        s_failures[s_failure_count].i2c_error = err;
+        s_failure_count++;
+    }
+}
+
 static uint16_t be16(const uint8_t *p)
 {
     return (uint16_t)(((uint16_t)p[0] << 8) | p[1]);
@@ -88,6 +99,7 @@ void shtc3_init(I2C_HandleTypeDef *hi2c)
     s_last_error = 0U;
     s_last_attempts = 0U;
     s_sleep_fail = 0U;
+    s_failure_count = 0U;
 }
 
 shtc3_status_t shtc3_read_id(uint16_t *id)
@@ -130,6 +142,7 @@ shtc3_status_t shtc3_measure(shtc3_sample_t *out)
     }
     s_last_error = 0U;
     s_last_attempts = 0U;
+    s_failure_count = 0U;
 
     shtc3_status_t st = wakeup();
     if (st != SHTC3_OK) {
@@ -144,10 +157,12 @@ shtc3_status_t shtc3_measure(shtc3_sample_t *out)
             st = receive(rx, sizeof(rx));
         }
         if (st != SHTC3_OK) {
+            record_failure(st, s_last_error);
             continue;
         }
         if ((shtc3_crc8(&rx[0], 2U) != rx[2]) || (shtc3_crc8(&rx[3], 2U) != rx[5])) {
             st = SHTC3_ERR_CRC;
+            record_failure(st, 0U);  /* the transfer itself was fine */
             continue;
         }
 
@@ -171,6 +186,20 @@ uint32_t shtc3_last_i2c_error(void)
 uint8_t shtc3_last_attempts(void)
 {
     return s_last_attempts;
+}
+
+uint8_t shtc3_failure_count(void)
+{
+    return s_failure_count;
+}
+
+bool shtc3_get_failure(uint8_t index, shtc3_failure_t *out)
+{
+    if ((out == NULL) || (index >= s_failure_count)) {
+        return false;
+    }
+    *out = s_failures[index];
+    return true;
 }
 
 uint32_t shtc3_sleep_fail_count(void)

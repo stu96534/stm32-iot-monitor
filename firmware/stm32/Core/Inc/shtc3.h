@@ -31,6 +31,11 @@ typedef struct {
     uint8_t  attempts;  /* 1 = first try succeeded */
 } shtc3_sample_t;
 
+typedef struct {
+    shtc3_status_t status;
+    uint32_t i2c_error;  /* HAL_I2C_GetError() of this attempt, 0 for a CRC error */
+} shtc3_failure_t;
+
 /* Remember the I2C handle. Sends nothing. */
 void shtc3_init(I2C_HandleTypeDef *hi2c);
 
@@ -51,6 +56,12 @@ shtc3_status_t shtc3_measure(shtc3_sample_t *out);
 uint32_t shtc3_last_i2c_error(void);
 /* Attempts used by the last shtc3_measure() call, success or not. */
 uint8_t shtc3_last_attempts(void);
+/* Failed attempts of the last shtc3_measure() call, also when a retry
+ * succeeded. Index 0 is attempt 1. A failed wake-up is not an attempt: the
+ * count is then 0 and the returned status tells the reason. */
+uint8_t shtc3_failure_count(void);
+/* false (and *out untouched) if index is out of range or out is NULL. */
+bool shtc3_get_failure(uint8_t index, shtc3_failure_t *out);
 uint32_t shtc3_sleep_fail_count(void);
 
 /* Short name for logs, e.g. "NACK". */

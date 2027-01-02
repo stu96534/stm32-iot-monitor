@@ -1,0 +1,220 @@
+[2027-01-02 11:13:41.794]# RECV ASCII/85 <<<
+shtc3: NACK err=0x00000004 attempts=0 dt=0 ms
+timestamp=88004
+PC13: t=88005 led=0
+
+
+[2027-01-02 11:13:42.303]# RECV ASCII/21 <<<
+PC13: t=88500 led=1
+
+
+[2027-01-02 11:13:42.616]# RECV ASCII/132 <<<
+m1_sensor boot
+found 0x3C
+scan: 1 device(s), 14 ms
+SHTC3 id: NACK err=0x00000004
+shtc3: NACK err=0x00000004 attempts=0 dt=0 ms
+
+
+[2027-01-02 11:13:43.095]# RECV ASCII/19 <<<
+PC13: t=500 led=1
+
+
+[2027-01-02 11:13:43.607]# RECV ASCII/20 <<<
+PC13: t=1000 led=0
+
+
+[2027-01-02 11:13:44.092]# RECV ASCII/20 <<<
+PC13: t=1500 led=1
+
+
+[2027-01-02 11:13:44.600]# RECV ASCII/83 <<<
+shtc3: NACK err=0x00000004 attempts=0 dt=0 ms
+timestamp=2004
+PC13: t=2005 led=0
+
+
+[2027-01-02 11:13:45.091]# RECV ASCII/20 <<<
+PC13: t=2500 led=1
+
+
+[2027-01-02 11:13:45.603]# RECV ASCII/20 <<<
+PC13: t=3000 led=0
+
+
+[2027-01-02 11:13:46.101]# RECV ASCII/20 <<<
+PC13: t=3500 led=1
+
+
+[2027-01-02 11:13:46.597]# RECV ASCII/83 <<<
+shtc3: NACK err=0x00000004 attempts=0 dt=0 ms
+timestamp=4004
+PC13: t=4005 led=0
+
+
+[2027-01-02 11:13:47.093]# RECV ASCII/20 <<<
+PC13: t=4500 led=1
+
+
+[2027-01-02 11:13:47.603]# RECV ASCII/20 <<<
+PC13: t=5000 led=0
+
+
+[2027-01-02 11:13:48.098]# RECV ASCII/20 <<<
+PC13: t=5500 led=1
+
+
+[2027-01-02 11:13:48.604]# RECV ASCII/83 <<<
+shtc3: NACK err=0x00000004 attempts=0 dt=0 ms
+timestamp=6004
+PC13: t=6005 led=0
+
+
+[2027-01-02 11:13:49.100]# RECV ASCII/20 <<<
+PC13: t=6500 led=1
+
+
+[2027-01-02 11:13:49.594]# RECV ASCII/20 <<<
+PC13: t=7000 led=0
+
+
+[2027-01-02 11:13:50.088]# RECV ASCII/20 <<<
+PC13: t=7500 led=1
+
+
+[2027-01-02 11:13:50.596]# RECV ASCII/83 <<<
+shtc3: NACK err=0x00000004 attempts=0 dt=0 ms
+timestamp=8004
+PC13: t=8005 led=0
+
+
+[2027-01-02 11:13:51.102]# RECV ASCII/20 <<<
+PC13: t=8500 led=1
+
+
+[2027-01-02 11:13:51.594]# RECV ASCII/20 <<<
+PC13: t=9000 led=0
+
+
+[2027-01-02 11:13:52.094]# RECV ASCII/20 <<<
+PC13: t=9500 led=1
+
+
+[2027-01-02 11:13:52.605]# RECV ASCII/85 <<<
+shtc3: NACK err=0x00000004 attempts=0 dt=0 ms
+timestamp=10004
+PC13: t=10005 led=0
+
+
+[2027-01-02 11:13:53.103]# RECV ASCII/21 <<<
+PC13: t=10500 led=1
+
+
+[2027-01-02 11:13:53.599]# RECV ASCII/21 <<<
+PC13: t=11000 led=0
+
+
+[2027-01-02 11:13:53.946]# RECV ASCII/26 <<<
+btn: press #1 t=11352 ms
+
+
+[2027-01-02 11:13:54.090]# RECV ASCII/21 <<<
+PC13: t=11500 led=1
+
+
+[2027-01-02 11:13:54.600]# RECV ASCII/85 <<<
+shtc3: NACK err=0x00000004 attempts=0 dt=0 ms
+timestamp=12004
+PC13: t=12005 led=0
+
+
+[2027-01-02 11:13:55.094]# RECV ASCII/21 <<<
+PC13: t=12500 led=1
+
+
+[2027-01-02 11:13:55.591]# RECV ASCII/21 <<<
+PC13: t=13000 led=0
+
+
+[2027-01-02 11:13:56.102]# RECV ASCII/21 <<<
+PC13: t=13500 led=1
+
+
+[2027-01-02 11:13:56.595]# RECV ASCII/85 <<<
+shtc3: NACK err=0x00000004 attempts=0 dt=0 ms
+timestamp=14004
+PC13: t=14005 led=0
+
+
+[2027-01-02 11:13:57.092]# RECV ASCII/21 <<<
+PC13: t=14500 led=1
+
+
+[2027-01-02 11:13:57.123]# RECV ASCII/26 <<<
+btn: press #2 t=14529 ms
+
+
+[2027-01-02 11:13:57.597]# RECV ASCII/21 <<<
+PC13: t=15000 led=0
+
+
+[2027-01-02 11:13:58.096]# RECV ASCII/21 <<<
+PC13: t=15500 led=1
+
+
+[2027-01-02 11:13:58.591]# RECV ASCII/85 <<<
+shtc3: NACK err=0x00000004 attempts=0 dt=0 ms
+timestamp=16004
+PC13: t=16005 led=0
+
+
+[2027-01-02 11:13:59.093]# RECV ASCII/21 <<<
+PC13: t=16500 led=1
+
+
+[2027-01-02 11:13:59.604]# RECV ASCII/21 <<<
+PC13: t=17000 led=0
+
+
+[2027-01-02 11:14:00.098]# RECV ASCII/21 <<<
+PC13: t=17500 led=1
+
+
+[2027-01-02 11:14:00.592]# RECV ASCII/85 <<<
+shtc3: NACK err=0x00000004 attempts=0 dt=0 ms
+timestamp=18004
+PC13: t=18005 led=0
+
+
+[2027-01-02 11:14:00.737]# RECV ASCII/26 <<<
+btn: press #3 t=18149 ms
+
+
+[2027-01-02 11:14:01.088]# RECV ASCII/21 <<<
+PC13: t=18500 led=1
+
+
+[2027-01-02 11:14:01.601]# RECV ASCII/21 <<<
+PC13: t=19000 led=0
+
+
+[2027-01-02 11:14:02.096]# RECV ASCII/21 <<<
+PC13: t=19500 led=1
+
+
+[2027-01-02 11:14:02.590]# RECV ASCII/85 <<<
+shtc3: NACK err=0x00000004 attempts=0 dt=0 ms
+timestamp=20004
+PC13: t=20005 led=0
+
+
+[2027-01-02 11:14:03.101]# RECV ASCII/21 <<<
+PC13: t=20500 led=1
+
+
+[2027-01-02 11:14:03.598]# RECV ASCII/21 <<<
+PC13: t=21000 led=0
+
+
+[2027-01-02 11:14:04.092]# RECV ASCII/21 <<<
+PC13: t=21500 led=1
