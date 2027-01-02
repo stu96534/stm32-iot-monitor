@@ -1,0 +1,4 @@
+shtc3: try 1/3 CRC err=0x00000000
+shtc3: OK after 2 attempts
+T=+24.31 C state=NORMAL on=2450 hyst=50
+T=+24.31 C RH=65.41 % raw_t=0x6567 raw_rh=0xA778 dt=25 ms

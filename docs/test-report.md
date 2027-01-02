@@ -49,7 +49,7 @@
 | 按鍵卡住（用電位當事件） | 按住不放時，下一次升溫一叫就被自動確認，使用者只聽到很短一聲 | 「PA0 是 Low」每一圈都被當成一次按下 | 用邊緣觸發＋一次按下只產生一個事件；可再加卡鍵偵測（Low 超過數秒就忽略並告警），壞掉時寧可多叫。[log](../assets/log-fault-button-stuck.log) |
 | OLED 斷線 | 進行中 | | |
 | SHTC3 斷線（拔 SDA） | 開機掃描只剩 OLED；`SHTC3 id: NACK err=0x00000004`；每 2 s `shtc3: NACK … attempts=0 dt=0 ms`；心跳、按鍵照常；OLED 全黑；警報不會叫 | 位址沒人 ACK（AF），驅動喚醒失敗不重試、立刻回報；OLED 只在量測成功後更新 | 連續失敗時在 OLED 顯示感測器異常、顯示與量測解耦（下一階段）。[log](../assets/log-fault-shtc3-unplugged.log) |
-| CRC 損毀（每 5 次量測翻 1 個 bit） | 只壞第一次：`shtc3: OK after 2 attempts`，溫度正常；三次全壞：`shtc3: CRC err=0x00000000 attempts=3 dt=37 ms`，那一期沒有新溫度，警報與 OLED 維持上一筆 | 驅動檢查兩組 CRC、最多重試 3 次，失敗時不寫輸出，狀態機沒收到事件 | 沒有 CRC 時錯的值會直接進狀態機。當時的 log 看不出第一次為什麼失敗，之後改成每次失敗都印一行 `shtc3: try 1/3 CRC err=0x00000000`，重試成功也印；改完重套「只壞第一次」上板，由人確認。改版前的 log：[重試](../assets/log-fault-crc-retry.log)、[失敗](../assets/log-fault-crc-fail.log) |
+| CRC 損毀（每 5 次量測翻 1 個 bit） | 只壞第一次：`shtc3: OK after 2 attempts`，溫度正常；三次全壞：`shtc3: CRC err=0x00000000 attempts=3 dt=37 ms`，那一期沒有新溫度，警報與 OLED 維持上一筆 | 驅動檢查兩組 CRC、最多重試 3 次，失敗時不寫輸出，狀態機沒收到事件 | 沒有 CRC 時錯的值會直接進狀態機。當時的 log 看不出第一次為什麼失敗，之後改成每次失敗都印一行 `shtc3: try 1/3 CRC err=0x00000000`，重試成功也印；改完重套「只壞第一次」上板確認（[改版後](../assets/log-fault-crc-retry-reason.log)）。改版前的 log：[重試](../assets/log-fault-crc-retry.log)、[失敗](../assets/log-fault-crc-fail.log) |
 
 ## 5. 還沒驗證的
 
